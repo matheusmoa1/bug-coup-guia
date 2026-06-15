@@ -1,0 +1,5 @@
+import { basicActions } from "../data/actions";
+import { characterCards } from "../data/cards";
+import { debtRows } from "../data/quickGuide";
+import { InfoTable } from "./InfoTable";
+export function QuickGuide() { const actionRows = basicActions.map((a) => [a.name, a.cost, a.name === "Ataque de Bug Crítico" ? "Um jogador perde 1 influência" : a.effect.replace(".", ""), a.block.startsWith("Não") ? "Não" : "Cliente/Stakeholder"]); const cardRows = characterCards.map((c) => [c.name, c.specialAction, c.cost, c.effect, c.name === "Auditor de Qualidade" ? "Bloqueia Desenvolvedor" : c.blockedBy]); return <div className="grid gap-6"><div><h3 className="mb-3 text-xl font-black text-slate-50">Ações básicas</h3><InfoTable headers={["Ação", "Custo", "Efeito", "Bloqueio"]} rows={actionRows} /></div><div><h3 className="mb-3 text-xl font-black text-slate-50">Cartas</h3><InfoTable headers={["Carta", "Ação", "Custo", "Efeito", "Bloqueio"]} rows={cardRows} /></div><div><h3 className="mb-3 text-xl font-black text-slate-50">Dívida Técnica</h3><InfoTable headers={["Teste", "Carta ligada", "Dívida"]} rows={debtRows} /></div></div>; }

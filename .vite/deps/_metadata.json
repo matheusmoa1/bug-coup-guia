@@ -1,0 +1,37 @@
+{
+  "hash": "30db0c11",
+  "configHash": "b1e4b145",
+  "lockfileHash": "4ea7f945",
+  "browserHash": "09d63491",
+  "optimized": {
+    "react/jsx-dev-runtime": {
+      "src": "../../node_modules/react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "f510a4a8",
+      "needsInterop": true
+    },
+    "react": {
+      "src": "../../node_modules/react/index.js",
+      "file": "react.js",
+      "fileHash": "6ae57db8",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "6b427200",
+      "needsInterop": true
+    },
+    "lucide-react": {
+      "src": "../../node_modules/lucide-react/dist/esm/lucide-react.js",
+      "file": "lucide-react.js",
+      "fileHash": "c80ab4d7",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-YBWPZILG": {
+      "file": "chunk-YBWPZILG.js"
+    }
+  }
+}

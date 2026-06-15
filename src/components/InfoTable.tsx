@@ -1,0 +1,3 @@
+export function InfoTable({ headers, rows }: { headers: string[]; rows: string[][] }) {
+  return <div className="overflow-x-auto rounded-lg border border-white/10 bg-panel/80"><table className="min-w-full divide-y divide-white/10 text-left text-sm"><thead className="bg-white/[0.06] text-xs uppercase tracking-normal text-slate-300"><tr>{headers.map((header) => <th key={header} className="px-4 py-3 font-black">{header}</th>)}</tr></thead><tbody className="divide-y divide-white/10">{rows.map((row) => <tr key={row.join("-")} className="align-top">{row.map((cell, index) => <td key={`${cell}-${index}`} className="px-4 py-3 leading-6 text-slate-200">{cell}</td>)}</tr>)}</tbody></table></div>;
+}
